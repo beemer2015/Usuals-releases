@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Usuals</title>
+    <link>https://github.com/beemer2015/Usuals-releases</link>
+    <description>New versions of Usuals</description>
+    <language>en</language>
+    <item>
+      <title>Usuals 1.1</title>
+      <pubDate>Sun, 15 Nov 2026 05:38:14 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- **Usuals now updates itself.** When a new version is out, the **Usuals** row in its menu gets an
+  update badge: choose **Usuals ▸ Update to Usuals …** to see what is new and install it.
+  **Usuals ▸ Check for Updates…** looks right away.
+- **Your own shortcut** (⌃⌘M to start with), and **double-tap ⌥, ⌃ or right ⌘** to open Usuals
+  without the mouse. Set them in **Usuals ▸** or in the setup window.
+- **Menus that look like the real ones**: no extra ⌥ versions of commands, the Apple menu with its
+  icons, and Recent Items in sections.
+]]></description>
+      <enclosure url="https://github.com/beemer2015/Usuals-releases/releases/download/v1.1/Usuals-1.1.zip" length="2240860" type="application/octet-stream" sparkle:edSignature="Fb9+gmGSNA/nl5nnUQAD3dESMMMo51W3reH5+kgbpjQkzOawVUMi1Lu48d59F3NJ2TcF9g2tNko+A7dwNaiBAg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: heQYmGOIc+DRDFlzjGpcE4Tlb5hHIUwR/xGBjBbKCL98jI7EBS2MAUgbggbdsLT1tE0dfe8Ymfo21+EIsMAvAg==
+length: 1791
+-->
