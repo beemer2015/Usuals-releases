@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>New versions of Usuals</description>
     <language>en</language>
     <item>
+      <title>Usuals 1.2</title>
+      <pubDate>Tue, 08 Dec 2026 02:29:21 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- **Usuals tells you when a command becomes one of your usuals**, and which number key runs it
+  next time.
+- **Safer rows.** Commands that send, remove, discard, revert, clear, reset, sign out or print no
+  longer become one-key rows on their own. You can still pin them on purpose.
+- **Typing can never wait for Usuals.** The double tap now only listens to the keyboard.
+- **Version** at the end of the Usuals menu, and a quieter start: no "Usuals is on" note at login.
+- Menus in languages other than English: nothing is learned on its own there for now (pinning works).
+]]></description>
+      <enclosure url="https://github.com/beemer2015/Usuals-releases/releases/download/v1.2/Usuals-1.2.zip" length="2144949" type="application/octet-stream" sparkle:edSignature="wr/WzoCNa8PFwum992Q/rLsbs988JUdlFlzP3DXc2PDH2m+dVwApsmVZNZvALiNg32X5rr6RKTsylLaSofOTDg=="/>
+    </item>
+    <item>
       <title>Usuals 1.1</title>
       <pubDate>Sun, 15 Nov 2026 05:38:14 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
@@ -24,6 +40,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: heQYmGOIc+DRDFlzjGpcE4Tlb5hHIUwR/xGBjBbKCL98jI7EBS2MAUgbggbdsLT1tE0dfe8Ymfo21+EIsMAvAg==
-length: 1791
+edSignature: HWywvJeXpTM83/x9fMsmG13nIeVolPZ2LZ+zzzqjNhXO/wd6C+Dz9XkpYnxmdp4mFrjgyYtLgliYUibltd5aCA==
+length: 2998
 -->
