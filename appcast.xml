@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>New versions of Usuals</description>
     <language>en</language>
     <item>
+      <title>Usuals 1.4</title>
+      <pubDate>Wed, 09 Dec 2026 03:37:41 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- **Updates and settings are easier to find.** Opening Usuals (from Applications or Spotlight) now
+  shows its version and a **Check for Updates…** button, and says where the other settings are:
+  open the menu and point to **Usuals**, its last item.
+- **The setup window shows the gesture.** On the click card, a small trackpad plays "hold ⌘, click
+  with two fingers" until you have done it once.
+- **Key caps light up.** Your keyboard shortcut is shown as keys, and they light up as you press
+  them, so you can see that Usuals hears your keyboard.
+- **The app's icon settles into place** at the top of the menu as it opens.
+- As before, all of it follows **Usuals ▸ Animations** and the system's Reduce Motion.
+]]></description>
+      <enclosure url="https://github.com/beemer2015/Usuals-releases/releases/download/v1.4/Usuals-1.4.zip" length="2178242" type="application/octet-stream" sparkle:edSignature="FA0jv6SfxS4EIysfqas88CcyDRO99WsfWzS4a9v0UWg5sRK4bAw0K/JGXGHxcIO6LBBsIe71YJyCUejqnUFbBQ=="/>
+    </item>
+    <item>
       <title>Usuals 1.3</title>
       <pubDate>Wed, 09 Dec 2026 03:09:12 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
@@ -57,6 +75,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rYcn11O+3apdx+3Iu/FEY98bcSlI+RBo/1WuG6rQbO1zs8gl9rUJ8rO6/f6ZRvAjcRC+o3wkl6GKQcbrSEr2Ag==
-length: 4235
+edSignature: O63UlF6jF/88S/2dsXesEnqCxMTXjKhz8OszojEaZTZHJcNzZNTw3PrSQnhk5DqwNerVsInh9Dw970q7F3vPBA==
+length: 5589
 -->
