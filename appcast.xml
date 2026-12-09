@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>New versions of Usuals</description>
     <language>en</language>
     <item>
+      <title>Usuals 1.3</title>
+      <pubDate>Wed, 09 Dec 2026 03:09:12 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- **Usuals moves a little.** When a command becomes one of your usuals, sparkles mark the moment;
+  when a command runs, a check mark and its name appear for a second.
+- **A ring shows where the menu opens** when you open it from the keyboard and it appears at the
+  text cursor instead of the pointer.
+- **The setup window** turns each passed check into a check mark with a bounce, and says
+  "You’re all set" when all three pass.
+- Notes grow or shrink smoothly when their text changes, and "Checking…" shows a spinner.
+- All of it follows **Usuals ▸ Animations** and the system's Reduce Motion.
+]]></description>
+      <enclosure url="https://github.com/beemer2015/Usuals-releases/releases/download/v1.3/Usuals-1.3.zip" length="2153268" type="application/octet-stream" sparkle:edSignature="n6NpMJZHs9L4hpz/1iyHbi9+wZ3JxbREh60R30KDLVu22xJ9nMBZSAREzDwSTCJ03SpSlOcMOYCtFDy0XDgnBA=="/>
+    </item>
+    <item>
       <title>Usuals 1.2</title>
       <pubDate>Tue, 08 Dec 2026 02:29:21 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
@@ -40,6 +57,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HWywvJeXpTM83/x9fMsmG13nIeVolPZ2LZ+zzzqjNhXO/wd6C+Dz9XkpYnxmdp4mFrjgyYtLgliYUibltd5aCA==
-length: 2998
+edSignature: rYcn11O+3apdx+3Iu/FEY98bcSlI+RBo/1WuG6rQbO1zs8gl9rUJ8rO6/f6ZRvAjcRC+o3wkl6GKQcbrSEr2Ag==
+length: 4235
 -->
