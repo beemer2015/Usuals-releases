@@ -54,7 +54,8 @@ interrupt you: the **Usuals** row in its menu gets an update badge. Choose
 new, click **Install Update**, then **Install and Relaunch** when it is ready,
 and Usuals restarts by itself a few seconds later. (Found just after Usuals
 starts, the window opens by itself.) **Usuals ▸ Check for Updates…** looks right
-away.
+away. (**Usuals** is the last item of the menu. From 1.4 on, opening Usuals again
+from Applications or Spotlight shows the same button, with the version you have.)
 
 Updates need none of the steps above again. Your settings, your usual commands
 and the permission stay as they are.
